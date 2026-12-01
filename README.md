@@ -19,6 +19,22 @@
 - Internet of Things (IoT)
 - Cybersecurity
 - Blockchain Technology
+
+## Projects
+
+### 🚗 Smart Parking System
+A Python-based parking management simulation with six parking slots.
+
+- **Technologies:** Python, Git, GitHub
+- **Features:** View available slots, park vehicles, remove vehicles, and check occupancy.
+- **Repository:** [View Smart Parking System](https://github.com/farooqsiddiqui132/my-project)
+
+## Current Goals
+- Build practical projects in IoT and Cybersecurity.
+- Improve Python programming skills.
+- Learn Git, GitHub, and collaborative development.
+- Explore ESP32-based IoT applications.
+
 - Software Development
 
 ## Projects
